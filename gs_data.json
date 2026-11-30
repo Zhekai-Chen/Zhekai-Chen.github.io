@@ -1,14 +1,14 @@
 {
   "name": "Zhekai Chen",
-  "citedby": 252,
-  "hindex": 7,
-  "i10index": 7,
+  "citedby": 338,
+  "hindex": 8,
+  "i10index": 8,
   "cites_per_year": {
     "2024": 8,
-    "2025": 107,
-    "2026": 136
+    "2025": 106,
+    "2026": 223
   },
-  "updated": "2026-08-17",
+  "updated": "2026-11-30",
   "publications": {
     "framer": {
       "bib": {
